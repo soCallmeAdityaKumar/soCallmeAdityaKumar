@@ -1,120 +1,133 @@
-
-
-<a href="https://komarev.com/ghpvc/?username=soCallmeAdityaKumar">
-  <img align="right" src="https://komarev.com/ghpvc/?username=soCallmeAdityaKumar&label=Visitors&color=0e75b6&style=flat" alt="Profile visitor" />
-</a>
-
-
-[![walkatime](https://wakatime.com/badge/user/eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc.svg)](https://wakatime.com/@eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc)
-
-<!-- Intro  -->
-<h1 align="center">
-        <samp>&gt; Hey There!, I am
-                <b><a target="_blank">Aditya Kumar</a></b>
-        </samp>
-</h1>
-
-
-<h2 align="center"> 
-  <samp>
-    「 I am a Final year Student at IIT Dhanbad,India 」
-    <br/>
-  </samp>
-</h2>
-
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
- <a href="https://www.linkedin.com/in/aditya-kumar-86a039227/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
- </a>
- <!-- <a href="https://dev.to/alsiam" target="_blank">
-  <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="alsiam" />
- </a> -->
- <a href="https://twitter.com/adi54321kumar" target="_blank">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
- </a>
-</p>
-<br />
-
-<!-- About Section -->
- # About me
- 
-<p>
- <img align="right" width="350" src="/assets/programmer.gif" alt="Coding gif" />
-  
- <h3>✌️ &emsp; <b>Google Summer of Code 2023 intern<b> @ Liquid Galaxy Project <br/></h3>
- <h3>✔️ &emsp; Open source conrtibutor at <b>Ankidroid<b><br/></h3>
- <h3>❤️ &emsp; Love to writing code and learning new features<br/></h3>
- <h3>📧 &emsp; Reach me anytime: adi54321kumar@gmail.com<br/></h3>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7F3FBF,100:F85D7F&height=200&section=header&text=Aditya%20Kumar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Android%20%E2%80%A2%20Open%20Source&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Aditya Kumar"/>
 </p>
 
-<br/>
-<br/>
-<br/>
-
-## Use To Code
-
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-
-<br/>
-
-## Tools 
-
-![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![Android Studio](https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-<br/>
-
-
-
 <p align="center">
-  <a href="https://github.com/soCallmeAdityaKumar">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=soCallmeAdityaKumar&theme=radical&border=7F3FBF&background=0D1117" alt="Aditya's GitHub streak"/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F85D7F&center=true&vCenter=true&width=600&lines=%3E+Hey+there!+I'm+Aditya+Kumar+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;Alum+%40+IIT+(ISM)+Dhanbad%2C+India+%F0%9F%8E%93;GSoC+2023+%40+Liquid+Galaxy+Project+%F0%9F%8C%8D;Open+source+contributor+%40+AnkiDroid+%F0%9F%93%9A;I+turn+%E2%98%95+into+Kotlin+%26+TypeScript" alt="Typing SVG"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/soCallmeAdityaKumar">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=soCallmeAdityaKumar&theme=radical" alt="Aditya's GitHub Contribution"/>
+  <a href="https://www.linkedin.com/in/aditya-kumar-86a039227/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/adi54321kumar"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter"/></a>
+  <a href="mailto:adi54321kumar@gmail.com"><img src="https://img.shields.io/badge/Email-F85D7F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=soCallmeAdityaKumar&label=Profile%20views&color=7F3FBF&style=flat-square" alt="Profile views"/>
+  <a href="https://wakatime.com/@eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc"><img src="https://wakatime.com/badge/user/eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc.svg?style=flat-square" alt="WakaTime"/></a>
+  <a href="https://github.com/soCallmeAdityaKumar?tab=followers"><img src="https://img.shields.io/github/followers/soCallmeAdityaKumar?label=Followers&style=flat-square&color=F85D7F" alt="Followers"/></a>
+</p>
+
+---
+
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## 🧑‍💻 About me
+
+<img align="right" width="340" src="./assets/programmer.gif" alt="Coding gif"/>
+
+```kotlin
+data class Developer(
+    val name: String = "Aditya Kumar",
+    val role: String = "Software Developer",
+    val location: String = "Dhanbad, India 🇮🇳",
+    val alumniOf: String = "IIT (ISM) Dhanbad",
+    val experience: List<String> = listOf(
+        "☀️ Google Summer of Code 2023 @ Liquid Galaxy Project",
+        "📚 Open source contributor @ AnkiDroid",
+    ),
+    val currentlyLoving: String = "Writing code & learning new things",
+    val reachMe: String = "adi54321kumar@gmail.com",
+)
+```
+
+- 💻 &nbsp;**Software Developer** · Alum of **IIT (ISM) Dhanbad**, India
+- ☀️ &nbsp;**Google Summer of Code 2023** contributor @ **Liquid Galaxy Project**
+- 📚 &nbsp;Open source contributor at **AnkiDroid**
+- ❤️ &nbsp;Love writing code and learning new things
+- 📫 &nbsp;Reach me anytime: **adi54321kumar@gmail.com**
+
+<br clear="right"/>
+
+---
+
+<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
+## 🛠️ Tech I use
+
+<p align="center">
+  <b>Languages</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=kotlin,java,js,ts,cpp,py,go&theme=dark" alt="Languages"/>
+</p>
+
+<p align="center">
+  <b>Frameworks & Databases</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=androidstudio,react,nodejs,express,flask,mongodb,postgres&theme=dark" alt="Frameworks"/>
+</p>
+
+<p align="center">
+  <b>Tools</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,linux&theme=dark" alt="Tools"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+</p>
+
+---
+
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+## 🚀 Top projects
+
+<p align="center">
+  <a href="https://github.com/soCallmeAdityaKumar/Google-Developers-Community-Visualization-Tool">
+    <img width="49%" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Google-Developers-Community-Visualization-Tool&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&description_lines_count=2" alt="GDG Visualization Tool"/>
+  </a>
+  <a href="https://github.com/soCallmeAdityaKumar/Gemini-Chat-APP">
+    <img width="49%" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Gemini-Chat-APP&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&description_lines_count=2" alt="Gemini Chat App"/>
+  </a>
+  <a href="https://github.com/soCallmeAdityaKumar/Book-Restaurants-Seat-and-Order-Grocery">
+    <img width="49%" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Book-Restaurants-Seat-and-Order-Grocery&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&description_lines_count=2" alt="Book Restaurants & Grocery"/>
+  </a>
+  <a href="https://github.com/soCallmeAdityaKumar/Netropolis">
+    <img width="49%" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Netropolis&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&description_lines_count=2" alt="Netropolis"/>
   </a>
 </p>
 
-<a> 
-    <a href="https://github.com/soCallmeAdityaKumar"><img alt="Aditya's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=soCallmeAdityaKumar&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <a href="https://github.com/soCallmeAdityaKumar"><img alt="Aditya's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=soCallmeAdityaKumar&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <br/>
-</a>
+<p align="center">
+  <a href="https://github.com/soCallmeAdityaKumar?tab=repositories"><img src="https://img.shields.io/badge/See_all_repos-7F3FBF?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
+</p>
 
+---
 
-![Aditya's Graph](https://github-readme-activity-graph.vercel.app/graph?username=soCallmeAdityaKumar&custom_title=Aditya's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## 📊 GitHub stats
 
+<p align="center">
+  <img height="180" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=soCallmeAdityaKumar&show_icons=true&count_private=true&include_all_commits=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="GitHub stats"/>
+  <img height="180" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=soCallmeAdityaKumar&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" alt="Top languages"/>
+</p>
 
-<br/>
-<br/>
-<br/>
-<br/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=soCallmeAdityaKumar&theme=radical&border=7F3FBF&background=0D1117&ring=F85D7F&fire=F85D7F&currStreakLabel=F8D866" alt="GitHub streak"/>
+</p>
 
-## Top Projects -
-[![Google-Developers-Community-Visualization-Tool](https://github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Google-Developers-Community-Visualization-Tool&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/soCallmeAdityaKumar/Google-Developers-Community-Visualization-Tool)
-[![Gemini-Chat-APP](https://github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Gemini-Chat-APP&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/soCallmeAdityaKumar/Gemini-Chat-APP)
-[![Book-Restaurants-Seat-and-Order-Grocery](https://github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Book-Restaurants-Seat-and-Order-Grocery&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/soCallmeAdityaKumar/Book-Restaurants-Seat-and-Order-Grocery)
-[![Netropolis](https://github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Netropolis&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/soCallmeAdityaKumar/Netropolis)  
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=soCallmeAdityaKumar&custom_title=Contribution%20Graph&bg_color=0D1117&color=C9D1D9&line=7F3FBF&point=F85D7F&area_color=7F3FBF&title_color=F85D7F&area=true&hide_border=true" alt="Activity graph"/>
+</p>
 
-<p align="left">
-  <a href="https://github.com/soCallmeAdityaKumar?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-All%20Repos-2962FF?style=for-the-badge&logo=koding&logoColor=white"/></a>
+<!-- Snake: generated by .github/workflows/snake.yml into the "output" branch -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soCallmeAdityaKumar/soCallmeAdityaKumar/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/soCallmeAdityaKumar/soCallmeAdityaKumar/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/soCallmeAdityaKumar/soCallmeAdityaKumar/output/github-snake-dark.svg" alt="Contribution snake"/>
+  </picture>
+</p>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F85D7F,50:7F3FBF,100:0D1117&height=120&section=footer" width="100%" alt="footer"/>
 </p>
