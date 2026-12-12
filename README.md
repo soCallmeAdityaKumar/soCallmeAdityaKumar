@@ -17,7 +17,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=soCallmeAdityaKumar&label=Profile%20views&color=1A7F37&style=flat-square" alt="Profile views"/>
-  <a href="https://wakatime.com/@eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc"><img src="https://wakatime.com/badge/user/eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc.svg?style=flat-square" alt="WakaTime"/></a>
   <a href="https://github.com/soCallmeAdityaKumar?tab=followers"><img src="https://img.shields.io/github/followers/soCallmeAdityaKumar?label=Followers&style=flat-square&color=39D353" alt="Followers"/></a>
 </p>
 
@@ -83,16 +82,16 @@ data class Developer(
 
 <p align="center">
   <a href="https://github.com/soCallmeAdityaKumar/Google-Developers-Community-Visualization-Tool">
-    <img width="49%" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Google-Developers-Community-Visualization-Tool&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9&description_lines_count=2" alt="GDG Visualization Tool"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Google-Developers-Community-Visualization-Tool&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9&description_lines_count=2" alt="GDG Visualization Tool"/>
   </a>
   <a href="https://github.com/soCallmeAdityaKumar/Gemini-Chat-APP">
-    <img width="49%" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Gemini-Chat-APP&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9&description_lines_count=2" alt="Gemini Chat App"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Gemini-Chat-APP&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9&description_lines_count=2" alt="Gemini Chat App"/>
   </a>
   <a href="https://github.com/soCallmeAdityaKumar/Book-Restaurants-Seat-and-Order-Grocery">
-    <img width="49%" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Book-Restaurants-Seat-and-Order-Grocery&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9&description_lines_count=2" alt="Book Restaurants & Grocery"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Book-Restaurants-Seat-and-Order-Grocery&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9&description_lines_count=2" alt="Book Restaurants & Grocery"/>
   </a>
   <a href="https://github.com/soCallmeAdityaKumar/Netropolis">
-    <img width="49%" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Netropolis&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9&description_lines_count=2" alt="Netropolis"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=soCallmeAdityaKumar&repo=Netropolis&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9&description_lines_count=2" alt="Netropolis"/>
   </a>
 </p>
 
@@ -106,16 +105,12 @@ data class Developer(
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="180" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=soCallmeAdityaKumar&show_icons=true&count_private=true&include_all_commits=true&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9" alt="GitHub stats"/>
-  <img height="180" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=soCallmeAdityaKumar&langs_count=8&layout=compact&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9" alt="Top languages"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=soCallmeAdityaKumar&show_icons=true&count_private=true&include_all_commits=true&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9" alt="GitHub stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soCallmeAdityaKumar&langs_count=8&layout=compact&theme=dark&border_color=1A7F37&bg_color=000000&title_color=39D353&icon_color=2EA043&text_color=C9D1D9" alt="Top languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=soCallmeAdityaKumar&theme=dark&border=1A7F37&background=000000&ring=39D353&fire=39D353&currStreakLabel=39D353&stroke=1A7F37&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=soCallmeAdityaKumar&custom_title=Contribution%20Graph&bg_color=000000&color=C9D1D9&line=1A7F37&point=39D353&area_color=1A7F37&title_color=39D353&area=true&hide_border=true" alt="Activity graph"/>
 </p>
 
 <!-- Snake: generated by .github/workflows/snake.yml into the "output" branch -->
